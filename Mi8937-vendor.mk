@@ -291,6 +291,7 @@ PRODUCT_PACKAGES += \
     land_libjpegdhw \
     land_libjpegdmahw \
     land_libjpegehw \
+    land_libllvd_smore \
     land_libmmcamera2_c2d_module \
     land_libmmcamera2_cpp_module \
     land_libmmcamera2_dcrf \
